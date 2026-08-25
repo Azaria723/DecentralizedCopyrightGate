@@ -37,6 +37,6 @@ python scripts/run_e2e.py
 python scripts/build_evidence.py fixtures/fair_use Azaria723/DecentralizedCopyrightGate fair-use-001
 ```
 
-Deployment and exact source parity are verified. No dispute transaction, validator verdict, or live royalty allocation is claimed yet.
+Deployment and exact source parity are verified. Three synthetic bilateral disputes completed on Studionet with `MAJORITY_AGREE`: `FAIR_USE → CREATOR`, `INFRINGEMENT → CLAIMANT`, and `INSUFFICIENT_EVIDENCE → HELD`. Final allocation totals are creator `1000`, claimant `1000`, held `1000`. See the verification matrix for transaction links and exact readbacks.
 
 See [contract.md](contract.md) for the threat model and [verification/studionet-e2e.md](verification/studionet-e2e.md) for the honest post-deployment evidence template.
